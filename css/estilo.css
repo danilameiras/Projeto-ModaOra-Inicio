@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Electrolize&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Electrolize&family=WDXL+Lubrifont+TC&display=swap');
+
+
+body, html {      
+    font-size: 62,5%;
+    color: black;    
+    font-family: "Electrolize", sans-serif;
+    font-weight: 400;
+    font-style: normal;    
+}
+
+.container__wrapper {
+    width: 90%;
+    margin: 2em auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;    
+    background-color: #162028;
+    padding: .2em;    
+}
+.header__nav {
+    margin: auto 3em;
+}
+.header__nav--list {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    gap: 2em;    
+    margin: 1.5em;
+}
+.header__nav--list a {
+    font-size: 1em;
+    text-decoration: none;
+    letter-spacing: .5em;
+    text-transform: uppercase;
+    color: #425564;    
+}
+.header__nav--list li{
+    font-size: .9em;
+}
+.header__nav--list a:hover{
+    color: #99a6b0;    
+    transition:  1 ease;
+}
+.header__logo {
+    font-family: "Electrolize", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2.5em;    
+    color: white;
+    margin: auto 5em;
+}
+.header-wrapper img{
+    background-position: left center;
+    background-size: cover;
+    width: 100%;    
+}
+
+.content__section {
+    margin: 10em auto;
+    width: 90%;
+}
+.content__section h1 {
+    text-align: center;    
+    font-size: 3em;
+    font-weight: 300;
+}
+.content__section p {
+    text-align: center;    
+    line-height: 2em;
+    font-size: 1.5em;
+    margin-top: 2em;
+}
+
+.content__photos {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin: auto;
+    gap: 3em;    
+}
+.content__item img {
+    width: 100%;
+    height: 20em;
+}
+.content__item--title {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2em;
+    font-weight: 400;
+    letter-spacing: .1em;
+}
+.content__item--prg {
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 1.5em;
+    letter-spacing: .1em;
+}
+
+.content__gen {
+    background-color: #003d52;
+    margin-top: 7em;    
+    padding: 5em;
+    color:  white;
+    text-align: left;
+    background-image: url(../imagens/bg_detalhe.png);
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    
+}
+.content__gen--titlle {
+    font-size: 5em;
+    font-weight: 300;
+    color:  white;
+    text-align: left;
+}
+.content__gen--text {
+    width: 40em;
+    font-size: 1.5em;
+    line-height: 1.5em;    
+}
+
+footer {
+    height: 5em;
+    background-color: #0b171f;
+    border-top: solid 1px #0b171f;    
+}
+footer p {
+    color: #6f8597;
+    text-align: center;
+    margin-top: 1.9em;    
+    letter-spacing: .5em;
+}
