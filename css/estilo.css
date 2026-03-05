@@ -34,10 +34,8 @@ body, html {
     text-transform: uppercase;
     color: #425564;    
 }
-
 .header__nav--list a:hover{
     color: #99a6b0;    
-    transition:  1 ease;
 }
 .header__logo {
     font-family: "Electrolize", sans-serif;
@@ -122,8 +120,7 @@ footer {
     padding: .9em;
     height: 3em;
     background-color: #192933;
-    border-top: solid 1px #192933;
-    
+    border-top: solid 1px #192933;   
 }
 footer p {
     margin: 3em;
